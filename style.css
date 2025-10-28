@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.margintop{
+  margin-top: 60px;
+}
+
+html, body {
+  overflow-x: hidden !important;
+}
+
+.navbar-toggler{
+    border: none !important;
+    outline: none !important;
+    color: transparent !important;
+}
+
+.navbar-nav .nav-link {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+
+}
+/* First Section */
+.custom-bg {
+  background-color: #DDC7BB;
+ 
+}
+.form-select {
+  height: 50px; 
+  font-size: 0.95rem; 
+  padding: 8px 12px;
+  border-radius: 8px; 
+}
+
+.btn {
+  height: 45px;
+  font-size: 0.95rem;
+  border-radius: 8px;
+}
+.custom-bg {
+  background-color: #DDC7BB;
+  border-radius: 12px;
+  padding: 2rem;
+}
+.lift-up {
+  position: relative;
+  top: -65px; 
+}
+
+.big-img {
+  transform: scale(1.5);
+}
+
+/* section 3 */
+.custom-bg {
+  background-color: #DDC7BB;
+  border-radius: 12px;
+  padding: 2rem;
+}
+h5 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.1rem;
+}
+
+p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Section 4 */
+.bg{
+    background-color: #DDC7BB;
+}
+
+
+
+
+
+
+
